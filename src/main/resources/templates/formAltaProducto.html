@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Alta del Producto</title>
+</head>
+<body>
+	<h1>Aplicacion de Productos: Alta de Producto</h1>
+	<form th:action="@{/productos/alta}" method="post">
+		<p><input type="text" name="idProducto" placeholder="codigo barras"></p>
+		<p><input type="text" name="descripcion" placeholder="Descripcion"></p>
+		<p><input type="text" name="precio" placeholder="precio"></p>
+		<p><input type="text" name="stock" placeholder="stock"></p>
+		<p><input type="date" name="fechaAlta" placeholder="fecha alta"></p>
+		
+		
+		<p><input type="submit" value="Enviar"></p>
+		
+	</form>
+</body>
+</html>
